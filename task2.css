@@ -1,0 +1,49 @@
+ 
+        .main{
+            display: flex;
+            position: relative;
+            
+        }
+   .img1{
+    width:500px ;
+    height:500px ;
+    border-radius:0px 200px 0px 200px ;
+    margin-left: 110px;
+    margin-top: 90px;
+   }
+    .text{
+        position: absolute;
+       top:357px;
+       left: 343px;
+        color: white;
+    }
+    .go,.face{
+       margin-left:5px ;
+    }
+    hr{
+        width: 80px;
+    }
+    .sig{
+        display: flex;
+        margin-top: 15px;
+    }
+     .btn{
+      margin-left: 110px;
+      margin-top: 162px;
+     }
+     .in,.mai,.pas,.pas1,.upp{
+        border:1px solid black;
+      margin-top:15px ;
+    height: 35px;
+    width: 311px;
+    border-radius: 5px;
+     }
+   .check{
+    margin-top: 15px;
+   }
+   input{
+    margin-top: 8px;
+    margin-left: 5px;
+   }
+  
+    
